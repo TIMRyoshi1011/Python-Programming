@@ -19,7 +19,7 @@ class SelectionView(arcade.View):
     def setup(self):
         """Set up the "level" here."""
         self.ui = arcade.SpriteList(use_spatial_hash=True)
-        self.cookies = arcade.Spritelist()
+        self.cookies = arcade.SpriteList()
 
         # Cookies
         cookie1, cookie2, cookie3 = (

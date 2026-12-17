@@ -31,15 +31,15 @@ class TitleView(arcade.View):
     def __init__ (self):
         """Initialize the game."""
         # Call the parent class and set up the window
-        super().init() # type: ignore
+        super().__init__() # type: ignore
 
         arcade.set_background_color(css.LIGHT_BLUE)
 
     def on_show_view(self):
         """Set up the game here. Call this function to restart the game."""
-        self.ui = arcade.Spritelist(use_spatial_hash=True)
-        self.headers = arcade.Spritelist(use_spatial_hash=True)
-        self.cookies = arcade.Spritelist()
+        self.ui = arcade.SpriteList(use_spatial_hash=True)
+        self.headers = arcade.SpriteList(use_spatial_hash=True)
+        self.cookies = arcade.SpriteList()
 
         #Setup the title screen text [1]
         title = arcade.Sprite(f"{game.IMG}/title-text.png", 0.32)

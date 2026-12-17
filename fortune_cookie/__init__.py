@@ -40,12 +40,12 @@ __stage__ =  "alpha"
 ROOT: Final = pathlib.Path(__file__).parent.as_posix() # Root folder
 CFG: Final = pathlib.Path(f"{ROOT}/cfg").as_posix()
 ASSETS: Final = pathlib.Path(f"{ROOT}/assets").as_posix()
-SFX: Final = pathlib.Path(f" {ASSETS}/sfx").as_posix()
+SFX: Final = pathlib.Path(f"{ASSETS}/sfx").as_posix()
 IMG: Final = pathlib. Path(f"{ASSETS}/img").as_posix()
 
 console: Final[rich.console.Console] = rich.console.Console()
 
-with pathlib.Path(f" {CFG}/dev.json").open("r") as file:
+with pathlib.Path(f"{CFG}/dev.json").open("r") as file:
     dev: dict = json.load(file)
 
 with pathlib.Path(f"{CFG}/user-settings.json").open("r") as file:
